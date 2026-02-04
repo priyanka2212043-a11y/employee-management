@@ -1,0 +1,46 @@
+﻿
+@{
+    ViewBag.Title = "leaveapplication";
+    Layout = "~/Views/Shared/_empLayout.cshtml";
+}
+<form method="post" enctype="multipart/form-data">
+<div class="container-fluid">
+    <div class="row py-2">
+        <div class="col-sm-12">
+            <p class="fs-3 text-center">Apply For Leave</p>
+            <hr class="mx-auto w-30" />
+        </div>
+
+        <!--application form start-->
+        <div class="col-sm-6 mt-3 shadow p-3 mb-5 bg-white rounded mx-auto ">
+            <h4 class="text-center">Application</h4>
+            <div class="form-floating mb-3">
+                <input type="text" name="subject" class="form-control" id="floatingInput" placeholder="name@example.com" required>
+                <label for="floatingSubject">Leave Subject</label>
+            </div>
+
+            <div class="form-floating">
+                <textarea class="form-control" name="detail" placeholder="Leave a comment here" id="floatingDetails" style="height:200px; resize:none"></textarea>
+                <label for="floatingDetails">Leave Details</label>
+            </div>
+           
+            <div class="form-floating mb-3">
+                <input type="date" name="fromdate" class="form-control" id="floatingFrom" placeholder="name@example.com" required>
+                <label for="floatingFrom">From Date</label>
+            </div>
+            <div class="form-floating mb-3">
+                <input type="date" name="todate" class="form-control" id="floatingTo" placeholder="name@example.com" required>
+                <label for="floatingTo">To Date</label>
+            </div>
+            <div class="form-floating mb-3">
+                <input type="file" name="file" class="form-control" id="floatingfile" placeholder="name@example.com">
+                <label for="floatingfile">Attachment</label>
+            </div>
+            <input type="submit" class="btn btn-danger" value="Send Application" />
+        </div>
+            <!--application form end-->
+        </div>
+  
+</div>
+    </form>
+

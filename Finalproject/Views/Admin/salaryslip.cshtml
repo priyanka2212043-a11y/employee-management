@@ -1,0 +1,42 @@
+﻿
+@{
+    ViewBag.Title = "salaryslip";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+<div class="container-fluid">
+
+    <form method="post">
+        <div class="row">
+            <div class="col-sm-10 mt-3 shadow p-3 mb-5 bg-body rounded mx-auto">
+                <h3>Employee Attendance Report</h3>
+                <div class="row">
+                    <div class="col-sm-4">
+                        <div class="form-floating mb-3">
+                            <select class="form-select" id="floatingSelect" aria-lable="Floating label select example">
+                                <option selected>Select Emloyee</option>
+                            </select>
+                            <label for="floatingselect">select employee</label>
+                        </div>
+                    </div>
+                    <div class="col-sm-4">
+                        <div class="form-floating mb-3">
+                            <input type="date" class="form-control" id="floatingfrom" placeholder="name@example.com" />
+                            <label for="floatingfrom">From Date</label>
+                        </div>
+                    </div>
+                    <div class="col-sm-4">
+                        <div class="form-floating mb-3">
+                            <input type="date" class="form-control" id="floatingform" placeholder="name@example.com" />
+                            <label for="floatingto">To Date</label>
+                        </div>
+                    </div>
+                    <div class="col-sm-2">
+                        <input type="submit" class="btn btn-danger" value="View Report" />
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </form>
+</div>

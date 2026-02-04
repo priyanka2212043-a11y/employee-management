@@ -1,0 +1,66 @@
+﻿
+@{
+    ViewBag.Title = "application";
+    Layout = "~/Views/Shared/_GeneralLayout.cshtml";
+}
+
+<div class="row py-2">
+    <div class="col-sm-10 mx-auto">
+        <div class="row">
+            <p class="fs-3 text-center">My <b class="text-primary text-mycolor"> Application</b></p><hr class="mx-auto w-30" />
+        </div>
+        <!--start job opening section-->
+        <div class="row">
+            <div class="col-sm-12">
+                <!--start opening card-->
+                <div class="card text-center mb-2">
+                    <div class="card-header">
+                        <i class="fa-solid fa-calendar-days text-black"></i> Posted on : 29/07/2025
+                        <span class="budge text-bg-success text-light">Active</span>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Sr. .Net developer</h5>
+                        <p class="card-text">With supporting text below as a natural lead-in to additional content.</p>
+
+                    </div>
+                    <div class="card-footer text-body-secondary">
+                        <i class="fa-solid fa-calendar-days text-black"></i> Expires on : 29/08/2025
+                        <span class="budge text-bg-danger text-light">Expire</span>
+                    </div>
+                </div>
+            </div>
+            <!--end opening card-->
+        </div>
+    </div>
+    <!--end job opening section-->
+</div>
+<div>
+    @if (Model != null && Model.Status != null)
+    {
+        <div class=" text-center mb-3">
+            <b>Status:</b>
+            @if (Model.Status == "Active")
+            {
+                <span class="badge bg-success">Active</span>
+            }
+            else if (Model.Status == "Pending")
+            {
+                <span class="badge bg-warning text-dark">Pending</span>
+            }
+            else if (Model.Status == "Rejected")
+            {
+                <span class="badge bg-danger">Rejected</span>
+            }
+            else
+            {
+                <span class="badge bg-secondary">Unknown</span>
+            }
+        </div>
+    }
+    else
+    {
+        <div class="text-center mb-3">
+            <b>Status:</b> <span class="badge bg-secondary">Not available</span>
+        </div>
+    }
+</div>

@@ -1,0 +1,77 @@
+﻿<!DOCTYPE html>
+@if (Session["emp"]==null)
+            {
+                <script>
+                    alert('login first')
+                    location.href='/home/emplogin'
+                </script>
+            }
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>@ViewBag.Title</title>
+    <link href="~/Content/css/all.css" rel="stylesheet" />
+    <link href="~/Content/bootstrap.min.css" rel="stylesheet" />
+    <script src="~/Content/bootstrap.bundle.js"></script>
+    <style>
+        .bg-mycolor {
+            background: #EF6C00;
+        }
+
+        .text-mycolor {
+            color: #FF1744 !important;
+        }
+
+        .dashdiv {
+            margin-top: 40px;
+            margin-bottom: 30px;
+        }
+
+        .dashic {
+            height: 55px;
+            width: 55px;
+            border-radius: 8px;
+            border: 1px solid black;
+            padding: 5px;
+            line-height: 45px;
+            font-size: 28px;
+        }
+
+        #dashcol a {
+            text-decoration: none;
+        }
+
+        .dashcard:hover {
+            transition: 2s;
+            transform: scale(1.1)
+        }
+
+        .dashcard {
+            transition: 2s;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-sm-12 bg-dark text-center text-mycolor text-uppercase">
+
+                Hello Employee Welcome to Dashboard,
+                (@Session["emp"])
+            </div>
+        </div>
+    </div>
+    <div>
+        @RenderBody()
+    </div>
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-sm-12 bg-dark text-center text-mycolor text-uppercase">
+                Design and Developed by priyanka,
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+

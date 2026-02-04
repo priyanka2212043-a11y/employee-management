@@ -1,0 +1,59 @@
+﻿
+@{
+    ViewBag.Title = "openingList";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+<div class="row">
+    <div class="col-sm-12">
+        <p class="fs-3 text-center">Our Current <b class="text-my-color">All Job opening</b></p>
+        <hr class="col-sm-12" />
+    </div>
+    <div class="col-sm-12">
+        <table class="table table-striped">
+            <thead>
+                <tr>
+                    <th>SR</th>
+                    <th>Job Id</th>
+                    <th>Job Title</th>
+                    <th>City</th>
+                    <th>Min Salary</th>
+                    <th>Max Salary</th>
+                    <th>Gender</th>
+                    <th>Shift</th>
+                    <th>Experience</th>
+                    <th>Education</th>
+                    <th>Added On</th>
+                    <th>End Date</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (System.Data.DataRow row in ViewBag.opening.Rows)
+                {
+                <tr>
+
+                    <td>S1</td>
+                    <td>@row["id"]</td>
+                    <td>@row["title"]</td>
+                    <td>@row["detail"]</td>
+                    <td>@row["jobtype"]</td>
+                    <td>@row["city"]</td>
+                    <td>@row["minsalary"]</td>
+                    <td>@row["maxsalary"]</td>
+                    <td>@row["gender"]</td>
+                    <td>@row["shift"]</td>
+                    <td>@row["exp"]</td>
+                    <td>@row["education"]</td>
+                    <td>@row["vacany"]</td>
+                    <td>@row["start"]</td>
+                    <td>@row["lastdate"]</td>
+                </tr>
+                }
+
+
+
+
+            </tbody>
+        </table>
+    </div>
+</div>

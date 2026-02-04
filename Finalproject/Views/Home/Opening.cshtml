@@ -1,0 +1,66 @@
+﻿@using System.Data
+@{ 
+
+    ViewBag.Title = "Opeaning";
+    Layout = "~/Views/Shared/_GeneralLayout.cshtml";
+}
+<div class="row py-2">
+    <div class="col-sm-10 mx-auto">
+        <div class="row">
+            <p class="fs-3 text-center">
+                Our Current
+                <b class="text-mycolor">Job Opening</b>
+            </p>
+            <hr class="mx-auto w-30" />
+
+        </div>
+        <!--Start job opening section-->
+        <div class="row">
+            @foreach (System.Data.DataRow row in ViewBag.Opening.Rows)
+            {
+                <!--start opening card-->
+                <div class="col-sm-6">
+              
+                    <div class="card text-center mt-2">
+                        <div class="card-header">
+                            <i class="fa-solid fa-calendar-days text-mycolor"></i>Posted on: @row["start"]
+                            <span class="badge text-bg-success text-light">@row["status"]</span>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                @row["title"]
+                            </h5>
+                            <p class="card-text">@row["detail"].</p>
+                            <div class="row text-dark">
+                                <div class="col-sm-4">Job Type : @row["jobtype"]</div>
+
+                                <div class="col-sm-4">City : @row["city"]</div>
+                                <div class="col-sm-4">Shift :@row["shift"]</div>
+                            </div>
+                            <br />
+                            <div class="row text-dark">
+                                <div class="col-sm-4">Total Opening: @row["vacany"]</div>
+                                <div class="col-sm-4">Salary: @row["minsalary"] To @row["maxsalary"] </div>
+                                <div class="col-sm-4">Required exp: @row["exp"]</div>
+
+                            </div>
+
+                            <hr />
+
+                            <div class="row text-dark">
+                                <div class="col-sm-8 mx-auto">Eductional Qualification: @row["education"]</div>
+                            </div>
+                            <a href="/home/apply?jobid=@row["id"]&title=@row["title"]" class="btn btn-primary mt-3">Apply Now</a>
+                        </div>
+                        <div class="card-footer text-muted">
+                            <i class="fa-solid fa-calendar-days text-mycolor"></i>Expired on: @row["lastdate"]
+                      </div>
+                  </div>
+               </div>
+            }
+                <!--end opening card-->
+            
+        </div>
+        <!--End job opening section-->
+    </div>
+</div>

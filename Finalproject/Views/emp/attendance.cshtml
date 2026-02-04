@@ -1,0 +1,37 @@
+﻿
+@{
+    ViewBag.Title = "attendance";
+    Layout = "~/Views/Shared/_empLayout.cshtml";
+}
+
+<div class="container-fluid">
+    <div class="row mt-4 ">
+        <div class="col-sm-12 text-center">
+            <h3>
+                Dear Employee !<br />
+                <span class="">Please mark your Attendance for Today</span>
+            </h3>
+            <hr />
+            <h4><span class="text-primary">Today is : @DateTime.Now.ToShortDateString()</span> (@DateTime.Now.DayOfWeek)</h4>
+            @if (ViewBag.data.Rows.Count > 0)
+            {
+                <h2 class="text-success">
+                    You are allready logged in at :
+                    @ViewBag.data.Rows[0]["addedon"]
+                </h2>
+            }
+            else
+            {
+
+
+                <form method="post">
+
+                    <button type="submit" class="btn btn-lg btn-secondary">Mark your Attendance</button>
+
+                </form>
+            }
+            <hr />
+            <span><a>View Previous Attendance Report</a></span>
+        </div>
+    </div>
+</div>

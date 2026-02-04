@@ -1,0 +1,237 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>@ViewBag.Title</title>
+
+    <link href="~/Content/css/all.css" rel="stylesheet" />
+    <link href="~/Content/bootstrap.min.css" rel="stylesheet" />
+    <script src="~/Content/bootstrap.bundle.js"></script>
+    <style>
+        .bg-mycolor {
+            background: #EF6C00;
+        }
+        .text-mycolor{
+            color:#FF1744;
+        }
+        .header{
+            height:50px;
+            padding-top:10px;
+        }
+        .ic{
+            font-sixe:12px;
+        }
+       #menu ul li a {
+            color:white;
+           font-size:18px;
+        }
+       .sliderimg{
+           height:500px;
+       }
+       .servicesimg{
+           height:150px;
+       }
+        .servicescard:hover {
+            transform: scale(1.1);
+            transition:2s;
+        }
+        .servicecard {
+            transition:2s;
+        }
+        .ufooter{
+            min-height:200px;
+        }
+        .bfooter{
+            height:50px;
+        }
+        .fact{
+            min-height:250px;
+        }
+        .gallery{
+            min-height:300px;
+        }
+        .team{
+            min-height:300px;
+        }
+        .factic{
+            height:80px;
+            width:80px;
+            border:1px solid grey;
+            border-radius:50%;
+            font-size:40px;
+            line-height:70px;
+            transition:2s;
+            padding:5px;
+            text-align:center;
+        }
+        .factic:hover{
+            background: #FE1744;
+            color:white;
+               transition:2s;
+        }
+        .imgpic{
+            height:200px;
+        }
+        .footermenu{
+
+        }
+        .webtext{
+            font-size:15px
+        }
+        .txtname{
+            line-height:50px;
+        }
+        .login{
+            margin-top:100px;
+            margin-bottom:100px;
+        }
+        .teamimg{
+            height:350px;
+        }
+         .imgservices {
+            font-size: 8px;
+            color: #ff0000 !important;
+        }
+         .directorimg{
+             height:350px;
+         }
+         .userimg{
+             height:120px;
+             width:120px;
+             border-radius:50%;
+             border:1px solid black;
+         }
+
+
+    </style>
+</head>
+<body>
+    <div class="container-fluid">
+        <!--start header-->
+        <div class="row header">
+        <div class="col-sm-4 text-center text-mycolor"> <b style="font-size:25px;">priyanka</b></div>
+        <div class="col-sm-4 text-center">info@abc.com</div>
+        <div class="col-sm-4 text-center">
+            <i class="fa-brands fa-facebook ic"></i>
+            <i class="fa-brands fa-instagram ic"></i>
+            <i class="fa-brands fa-twitter ic"></i>
+            <i class="fa-brands fa-whatsapp-square ic"></i>
+    </div>
+        </div>
+    <!--end header-->
+        <!--START MENU-->
+        <div class="row bg-mycolor">
+            <div class="col-sm-10 ma-auto p-0">
+                <nav class="navbar navbar-expand-lg">
+                    <div class="container-fluid">
+                      
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                            <div id="menu" class="mx-auto">
+                                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                                    <li class="nav-item">
+                                        <a class="nav-link active" href="/home/index"> <i class=" fa-solid fa-house"></i>home</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/home/about">About Us</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/home/services">Services</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/home/contact">Contact US </a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/home/team">Our Team</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/home/Opening">Current Opening</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/home/apply">Apply For Job</a>
+                                    </li>
+
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/home/application">My Application</a>
+                                    </li>
+                                   
+                                    <li class="nav-item dropdown">
+                                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                            Login
+                                        </a>
+                                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                            <li><a class="dropdown-item text-mycolor" href="/home/login">Adim Login</a></li>
+                                            <li><a class="dropdown-item text-mycolor" href="/home/emplogin">Employee Login</a></li>
+
+                                        </ul>
+                                    </li>
+
+                                </ul>
+                                </div>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </div>
+        <!--END MENU-->
+    <div>
+        @RenderBody()
+    </div>
+        <!--ufooter start -->
+        <div class="container-fluid bg-dark">
+            <div class="row ufooter">
+                <div class="col-sm-10 ma-auto"></div>
+                <div class="col-sm-10 mx-auto">
+                    <div class="row">
+                        <div class="col-sm-3 p-3 text-light">
+                            <p class="fs-5">Contact Address</p>
+                            <p> sec - 8 vikas nagar lucknow 226022</p> <br />
+                            <span><i class="fa-solid fa-phone"></i> +91 8960072586</span><br />
+                            <span><i class="fa-solid fa-phone"></i> +91 8960072586</span><br />
+                            <span><i class="fa-solid fa-envelope"></i> info@examole.com</span><br />
+
+                            <i class="fa-brands fa-facebook ic"></i>
+                            <i class="fa-brands fa-instagram ic"></i>
+                            <i class="fa-brands fa-twitter ic"></i>
+                            <i class="fa-brands fa-whatsapp-square ic"></i>
+                        </div>
+                        <div class="col-sm-3 p-3 text-light">
+                            <p class="footermenu"><i class="fa-solid fa-arrow-right"></i>home</p>
+                            <p class="footermenu"><i class="fa-solid fa-arrow-right"></i>about us</p>
+                            <p class="footermenu"><i class="fa-solid fa-arrow-right"></i>services</p>
+                            <p class="footermenu"><i class="fa-solid fa-arrow-right"></i>team</p>
+                            <p class="footermenu"><i class="fa-solid fa-arrow-right"></i>gallery</p>
+                        </div>
+                        <div class="col-sm-3 p-3 text-light">
+                            <p class="footermenu"><i class="fa-solid fa-arrow-right"></i>home</p>
+                            <p class="footermenu"><i class="fa-solid fa-arrow-right"></i>about us</p>
+                            <p class="footermenu"><i class="fa-solid fa-arrow-right"></i>services</p>
+                            <p class="footermenu"><i class="fa-solid fa-arrow-right"></i>team</p>
+                            <p class="footermenu"><i class="fa-solid fa-arrow-right"></i>gallery</p>
+                        </div>
+                        <div class="col-sm-3 p-3 text-light">
+                            <p class="fs-5">about website</p>
+                            <p class=" webtext">Many novice writers tend to make a sharp distinction between content and style, thinking that a paper can be strong in one and weak in the other, but focusing on organization shows how content and style converge in deliberative academic writing. Your professors will view even the most elegant prose as rambling and tedious if there isn’t a careful, coherent argument to give the text meaning. Paragraphs are the “stuff ” of academic writing and, thus, worth our attention here.</p>
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+        <!--ufooter end-->
+        <!--bfooter start-->
+        <div class="container-fluid">
+            <div class="row bfooter bg-dark">
+                <div class="col-sm-12 text-center text-light">
+                    <span class="txtname">Develop by priyanka; <a href="https;//www.techpile.in" target="_blank"></a></span>
+
+                </div>
+            </div>
+          
+        </div>
+        <!--bfooter end-->
+</body>
+</html>
